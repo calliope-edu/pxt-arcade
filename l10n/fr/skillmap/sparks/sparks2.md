@@ -100,7 +100,7 @@ Pour l'instant, le score gagnant est toujours 30. Remplaçons le score final par
 ``||info(noclick):quand le score atteint [30]||`` qui se trouve déjà dans l'espace de travail.
 
 - :circle: Dans la catégorie ``||game:Jeu||``, fais glisser<br/>
-``||game:time since start (tenths)||``<br/>
+``||game:temps depuis le début (dixièmes)||``<br/>
 pour remplacer le **0** dans le bloc <br/>
 ``||info(noclick):définir score à [0]||``.
 
@@ -354,7 +354,7 @@ namespace game {
      * This is a reporter block that returns
      * the number of seconds since the game started
      */
-    //% block="time since start (tenths) "
+    //% block="temps depuis le début (dixièmes) "
     export function timeSinceStartSec(): number {
         return game.runtime()/100;
     }

@@ -100,7 +100,7 @@ Im Moment ist die Gewinnpunktzahl immer 30. Lass uns die Endpunktzahl in die Zei
 ``||info(noclick):bei Punktzahl [30]||`` Container, der schon im Arbeitsbereich liegt.
 
 - :circle: Ziehe aus der Kategorie ``||game:Spiel||`` den Block<br/>
-``||game:time since start (tenths)||``<br/>
+``||game:Zeit seit Start (Zehntelsekunden)||``<br/>
 und ersetze damit die **0** im <br/>
 ``||info(noclick):setze Punktzahl auf [0]||`` Block.
 
@@ -354,7 +354,7 @@ namespace game {
      * This is a reporter block that returns
      * the number of seconds since the game started
      */
-    //% block="time since start (tenths) "
+    //% block="Zeit seit Start (Zehntelsekunden) "
     export function timeSinceStartSec(): number {
         return game.runtime()/100;
     }
