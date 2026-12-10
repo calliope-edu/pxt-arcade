@@ -256,11 +256,11 @@ forever(function () {
 namespace controller{
 
     export enum Speeds {
-        //% block="fast"
+        //% block="rapide"
         Fast,
-        //% block="medium"
+        //% block="moyenne"
         Med,
-        //% block="slow"
+        //% block="lente"
         Slow
     }
 
@@ -271,7 +271,7 @@ namespace controller{
     */
     //% color="#d54322"
     //% blockId=move_only_onscreen_with_arrows
-    //% block="move $thisSprite=variables_get(mamaDino) up or down with speed $mySpeed"
+    //% block="déplacer $thisSprite=variables_get(mamaDino) vers le haut ou le bas à la vitesse $mySpeed"
     //% mySpeed.defl=Speeds.Fast
     //% inlineInputMode=inline
     export function moveOnlyOnscreenWithArrows(thisSprite: Sprite, mySpeed: Speeds) {

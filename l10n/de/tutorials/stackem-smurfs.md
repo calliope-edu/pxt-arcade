@@ -23,7 +23,7 @@ Lass uns zum Start einen Schlumpf auf den Boden setzen.
 
 
 - :sun: Öffne die Kategorie ``||smurfy: Smurfy||`` **im Werkzeugkasten** und nimm dir <br/>
-``||smurfy:set first Smurf||``.<br/>
+``||smurfy:setze ersten Schlumpf||``.<br/>
 Stecke ihn in den leeren <br/>
 ``||loops(noclick): beim Start||`` <br/>
 Block, der schon im Arbeitsbereich liegt.
@@ -41,7 +41,7 @@ Block, der schon im Arbeitsbereich liegt.
 In den Anleitungen färben wir manche Wörter ein, damit du besser erkennst, wonach du suchst.
 
 Wenn wir zum Beispiel den <br/>
-``||smurfy:set first Smurf||``<br/>
+``||smurfy:setze ersten Schlumpf||``<br/>
 Block vorschlagen, meinen wir diesen hier: <br/>
 
 ```block
@@ -105,7 +105,7 @@ Jetzt brauchen wir einen Schlumpf zum Stapeln!
 ---
 
 -  :sun: Ziehe aus der Kategorie `||smurfy:Smurfy||`<br/>
-`||smurfy:new floating Smurf||`<br/>
+`||smurfy:neuer schwebender Schlumpf||`<br/>
 und stecke ihn **ans Ende** des `||loops(noclick):beim Start||`-Containers.
 
 
@@ -143,7 +143,7 @@ Wir haben einen schwebenden Schlumpf – jetzt müssen wir dem Computer sagen, w
 und lege ihn in **einen freien Bereich** des Arbeitsbereichs.
 
 - :sun: Geh jetzt zu `||smurfy:Smurfy||` und ziehe<br/>
-`||smurfy:drop Smurf||`<br/>
+`||smurfy:lass Schlumpf fallen||`<br/>
 in den leeren<br/>
 `||controller(noclick):wenn A Knopf gedrückt||`<br/>
 Container, der jetzt im Arbeitsbereich liegt.
@@ -443,7 +443,7 @@ namespace smurfy {
     */
     //% blockId=drop_smurf 
     //% help=tutorial-only
-    //% block="drop Smurf"
+    //% block="lass Schlumpf fallen"
     export function drop_smurf() {
         moving_smurf.ay = 300
         moving_smurf.vx = 0
@@ -456,7 +456,7 @@ namespace smurfy {
     */
     //% blockId=first_smurf 
     //% help=tutorial-only
-    //% block="set first Smurf $myImage"
+    //% block="setze ersten Schlumpf $myImage"
     //% myImage.shadow=screen_image_picker
     //% myImage.defl=assets.image`jump`
     //% weight=200
@@ -476,7 +476,7 @@ namespace smurfy {
     */
     //% blockId=add_smurf 
     //% help=tutorial-only
-    //% block="new floating Smurf"
+    //% block="neuer schwebender Schlumpf"
     export function add_floating_smurf() {
         speed = 60 + (info.score() * 3)
         moving_smurf = sprites.create(village[randint(0, village.length - 1)], SpriteKind.Smurf)

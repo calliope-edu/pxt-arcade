@@ -793,7 +793,7 @@ namespace snow {
 
 
     //% blockId=short_blizz
-    //% block="add blizzard to $thisSprite"
+    //% block="füge Schneesturm zu $thisSprite hinzu"
     //% thisSprite.defl="scenery"
     //% thisSprite.shadow="variables_get"
     //% help=github:docs/short_blizz
@@ -813,7 +813,7 @@ namespace sprites{
     /**
     * Bundle together code blocks
     */
-    //% block="add globe"  weight=300
+    //% block="füge Schneekugel hinzu"  weight=300
     //% handlerStatement=1
     export function wrap1(handler: () => void) {
         handler();
@@ -822,7 +822,7 @@ namespace sprites{
     /**
     * Bundle together code blocks
     */
-    //% block="add scenery"  weight=200
+    //% block="füge Landschaft hinzu"  weight=200
     //% handlerStatement=1
     export function wrap2(handler: () => void) {
         handler();
@@ -832,7 +832,7 @@ namespace sprites{
     /**
     * Bundle together code blocks
     */
-    //% block="add animation"  weight=100
+    //% block="füge Animation hinzu"  weight=100
     //% handlerStatement=1
     export function wrap3(handler: () => void) {
         handler();
