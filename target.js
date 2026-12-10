@@ -870,8 +870,8 @@ var pxtTargetBundle = {
                 "popout": true
             },
             {
-                "name": "dev · calliope-main · abca8d1",
-                "path": "https://github.com/calliope-edu/pxt-arcade/commit/abca8d11294e62be29063c7d3d855020370da5dd",
+                "name": "dev · calliope-main · 4c05483",
+                "path": "https://github.com/calliope-edu/pxt-arcade/commit/4c05483d0f4178fa597edeef338d83ee2662da1d",
                 "calliopeBuild": true
             }
         ],
@@ -1600,15 +1600,15 @@ var pxtTargetBundle = {
     "calliopeBuild": {
         "channel": "dev",
         "version": "calliope-main",
-        "commit": "abca8d11294e62be29063c7d3d855020370da5dd",
-        "builtAt": "2026-11-24T13:17:03Z",
+        "commit": "4c05483d0f4178fa597edeef338d83ee2662da1d",
+        "builtAt": "2026-12-10T09:33:47Z",
         "ui": null,
         "widget": null,
         "libs": {}
     },
     "versions": {
         "branch": "calliope-main",
-        "commits": "https://github.com/calliope-edu/pxt-arcade/commits/abca8d11294e62be29063c7d3d855020370da5dd",
+        "commits": "https://github.com/calliope-edu/pxt-arcade/commits/4c05483d0f4178fa597edeef338d83ee2662da1d",
         "target": "4.2.1",
         "pxt": "13.2.1"
     },

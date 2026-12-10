@@ -23,7 +23,7 @@ Ajoutons d'abord un Schtroumpf au sol pour commencer.
 
 
 - :sun: Ouvre la catégorie ``||smurfy: Smurfy||`` **dans la boîte à outils** et prends <br/>
-``||smurfy:set first Smurf||``.<br/>
+``||smurfy:définir premier Schtroumpf||``.<br/>
 Emboîte-le dans le bloc vide <br/>
 ``||loops(noclick): au démarrage||`` <br/>
 qui se trouve déjà dans l'espace de travail.
@@ -41,7 +41,7 @@ qui se trouve déjà dans l'espace de travail.
 Dans les instructions, nous colorons certains textes pour te montrer plus facilement ce que tu cherches.
 
 Par exemple, quand nous te proposons le bloc <br/>
-``||smurfy:set first Smurf||``<br/>
+``||smurfy:définir premier Schtroumpf||``<br/>
 nous te dirigeons vers <br/>
 
 ```block
@@ -105,7 +105,7 @@ Maintenant, il nous faut un Schtroumpf à empiler !
 ---
 
 -  :sun: Depuis la catégorie `||smurfy:Smurfy||`, fais glisser<br/>
-`||smurfy:new floating Smurf||`<br/>
+`||smurfy:nouveau Schtroumpf flottant||`<br/>
 et emboîte-le **à la fin** du conteneur `||loops(noclick):au démarrage||`.
 
 
@@ -143,7 +143,7 @@ Nous avons un Schtroumpf qui flotte, maintenant il faut dire à l'ordinateur qua
 et dépose-le dans **une zone vide** de l'espace de travail. 
 
 - :sun: Ensuite, va dans `||smurfy:Smurfy||` et fais glisser<br/>
-`||smurfy:drop Smurf||`<br/>
+`||smurfy:lâcher Schtroumpf||`<br/>
 dans le conteneur vide<br/>
 `||controller(noclick):quand bouton A est appuyé||`<br/>
 qui se trouve maintenant dans l'espace de travail. 
@@ -443,7 +443,7 @@ namespace smurfy {
     */
     //% blockId=drop_smurf 
     //% help=tutorial-only
-    //% block="drop Smurf"
+    //% block="lâcher Schtroumpf"
     export function drop_smurf() {
         moving_smurf.ay = 300
         moving_smurf.vx = 0
@@ -456,7 +456,7 @@ namespace smurfy {
     */
     //% blockId=first_smurf 
     //% help=tutorial-only
-    //% block="set first Smurf $myImage"
+    //% block="définir premier Schtroumpf $myImage"
     //% myImage.shadow=screen_image_picker
     //% myImage.defl=assets.image`jump`
     //% weight=200
@@ -476,7 +476,7 @@ namespace smurfy {
     */
     //% blockId=add_smurf 
     //% help=tutorial-only
-    //% block="new floating Smurf"
+    //% block="nouveau Schtroumpf flottant"
     export function add_floating_smurf() {
         speed = 60 + (info.score() * 3)
         moving_smurf = sprites.create(village[randint(0, village.length - 1)], SpriteKind.Smurf)
