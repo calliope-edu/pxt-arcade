@@ -11,7 +11,8 @@
         "README.md",
         "assets.json",
         "ext.ts",
-        "_locales/de/makeymakey-strings.json"
+        "_locales/de/makeymakey-strings.json",
+        "_locales/es/makeymakey-strings.json"
     ],
     "supportedTargets": [
         "arcade"

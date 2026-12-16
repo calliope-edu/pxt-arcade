@@ -10,7 +10,8 @@
         "README.md",
         "circuitplayground.ts",
         "circuitplayground.jres",
-        "_locales/de/circuit-playground-character-icons-strings.json"
+        "_locales/de/circuit-playground-character-icons-strings.json",
+        "_locales/es/circuit-playground-character-icons-strings.json"
     ],
     "public": true,
     "supportedTargets": [

@@ -1,0 +1,4 @@
+{
+  "seesaw.Seesaw.INPUT": "Controlador para el convertidor genérico Seesaw por I2C\n:param ~busio.I2C i2c_bus: Bus al que está conectado el SeeSaw\n:param int addr: Dirección I2C del dispositivo SeeSaw",
+  "{id:category}Seesaw": "Seesaw"
+}

@@ -10,7 +10,8 @@
         "main.ts",
         "README.md",
         "grid.ts",
-        "_locales/de/sprite-grid-strings.json"
+        "_locales/de/sprite-grid-strings.json",
+        "_locales/es/sprite-grid-strings.json"
     ],
     "supportedTargets": [
         "arcade"

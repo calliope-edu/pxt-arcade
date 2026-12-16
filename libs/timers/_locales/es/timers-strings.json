@@ -1,0 +1,14 @@
+{
+  "timer.after": "Después de un cierto tiempo, se ejecutará el código que contiene.\nLos bloques que vienen después se ejecutan sin esperar.",
+  "timer.background": "Ejecuta el código que contiene por separado del resto del código.\nEsto crea un contexto separado para \"pausa\", de modo que las pausas\ndentro o fuera de este código están separadas.",
+  "timer.debounce": "Cuando este bloque no se ha llamado con la clave dada\ndurante un cierto tiempo, ejecuta el código que contiene.\nTambién se conoce como \"debounce\".",
+  "timer.throttle": "Asegura que el código que contiene no se ejecute más de\nuna vez por intervalo de tiempo para la clave dada.\nTambién se conoce como \"throttle\".",
+  "timer.after|block": "después de $time hacer",
+  "timer.background|block": "hacer por separado",
+  "timer.debounce|block": "cuando $key lleve $time sin cambios hacer",
+  "timer.debounce|param|key|defl": "acción",
+  "timer.throttle|block": "para $key como máximo una vez cada $time hacer",
+  "timer.throttle|param|key|defl": "acción",
+  "timer|block": "temporizador",
+  "{id:category}Timer": "Temporizador"
+}

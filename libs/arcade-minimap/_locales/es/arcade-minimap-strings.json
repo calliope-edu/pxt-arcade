@@ -1,0 +1,8 @@
+{
+  "minimap.getImage|block": "imagen de $minimap",
+  "minimap.includeSprite|block": "dibujar $sprite en $minimap || a escala $spriteScale",
+  "minimap.minimap|block": "minimapa || escala %scale con borde $borderWidth $borderColor",
+  "{id:category}Minimap": "Minimapa",
+  "{id:group}Minimap": "Minimapa",
+  "{id:group}Sprites": "Sprites"
+}

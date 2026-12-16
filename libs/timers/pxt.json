@@ -9,7 +9,8 @@
         "main.ts",
         "README.md",
         "timers.ts",
-        "_locales/de/timers-strings.json"
+        "_locales/de/timers-strings.json",
+        "_locales/es/timers-strings.json"
     ],
     "supportedTargets": [
         "arcade"

@@ -34,7 +34,8 @@
         "input.ts",
         "menuSprite.ts",
         "api.ts",
-        "_locales/de/arcade-mini-menu-strings.json"
+        "_locales/de/arcade-mini-menu-strings.json",
+        "_locales/es/arcade-mini-menu-strings.json"
     ],
     "supportedTargets": [
         "arcade"

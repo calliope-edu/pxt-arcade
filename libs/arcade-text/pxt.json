@@ -10,7 +10,8 @@
         "main.ts",
         "README.md",
         "text.ts",
-        "_locales/de/arcade-text-strings.json"
+        "_locales/de/arcade-text-strings.json",
+        "_locales/es/arcade-text-strings.json"
     ],
     "supportedTargets": [
         "arcade"

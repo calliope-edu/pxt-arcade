@@ -12,7 +12,8 @@
         "fade.ts",
         "palettes.ts",
         "effect.ts",
-        "_locales/de/color-fading-strings.json"
+        "_locales/de/color-fading-strings.json",
+        "_locales/es/color-fading-strings.json"
     ],
     "public": true,
     "supportedTargets": [

@@ -3,7 +3,8 @@
     "version": "0.1.0",
     "files": [
         "main.ts",
-        "_locales/de/arcade-extension-utils-strings.json"
+        "_locales/de/arcade-extension-utils-strings.json",
+        "_locales/es/arcade-extension-utils-strings.json"
     ],
     "supportedTargets": [
         "arcade"

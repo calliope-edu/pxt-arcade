@@ -9,7 +9,8 @@
     "files": [
         "README.md",
         "seesaw.ts",
-        "_locales/de/seesaw-strings.json"
+        "_locales/de/seesaw-strings.json",
+        "_locales/es/seesaw-strings.json"
     ],
     "public": true,
     "additionalFilePaths": []

@@ -37,7 +37,8 @@
         "docs/on-sprite-update-interval.md",
         "docs/on-sprite-kind-update-interval.md",
         "docs/transform-sprite-image.md",
-        "_locales/de/arcade-sprite-util-strings.json"
+        "_locales/de/arcade-sprite-util-strings.json",
+        "_locales/es/arcade-sprite-util-strings.json"
     ],
     "public": true,
     "supportedTargets": [

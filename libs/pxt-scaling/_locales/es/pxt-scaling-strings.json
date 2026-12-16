@@ -1,0 +1,13 @@
+{
+    "scaling.scale2x": "dado:\n* [a][b][c]\n[d][e][f]\n[g][h][i]\n* escala el píxel e a\n* [e0][e1]\n[e2][e3]\n* los píxeles que quedarían fuera del borde se sustituyen por\nel píxel más cercano del interior",
+    "scaling.scale3x": "dado:\n* [a][b][c]\n[d][e][f]\n[g][h][i]\n* escala el píxel e a\n* [e0][e1][e2]\n[e3][e4][e5]\n[e6][e7][e8]\n* los píxeles que quedarían fuera del borde se sustituyen por\nel píxel más cercano del interior",
+    "scaling.createRotations|block": "matriz de $count rotaciones de $im|| con relleno $padding",
+    "scaling.rot|block": "girar $im $deg grados || con $padding",
+    "scaling.scale2x|block": "escalar $im por 2x",
+    "scaling.scale3x|block": "escalar $im por 3x",
+    "scaling.scaleHalfX|block": "escalar $im por 0,5x",
+    "scaling|block": "escalado",
+    "{id:category}Images": "Imágenes",
+    "{id:category}Scaling": "Escalado",
+    "{id:group}Scaling": "Escalado"
+}
