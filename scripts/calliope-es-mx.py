@@ -86,6 +86,9 @@ PROSE = [
     (r"«([^»\n]*)»", r'"\1"'),
 ]
 
+# pages of l10n/es-mx written by hand (Microsoft's es-MX names), not derived
+MANUAL = {"projects.md"}
+
 FENCE = re.compile(r"^(\s*)(```|~~~)")
 REFSPAN = re.compile(r"\|\|([\w\-()]+:)?([^|\n]+)\|\|")
 
@@ -143,6 +146,8 @@ def main():
                 continue
             src = os.path.join(root, f)
             rel = os.path.relpath(src, SRC)
+            if rel in MANUAL:
+                continue
             dst = os.path.join(DST, rel)
             text = open(src, encoding="utf-8").read()
             mx = convert(text)
