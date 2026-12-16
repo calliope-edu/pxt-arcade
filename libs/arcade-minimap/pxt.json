@@ -10,7 +10,8 @@
         "main.ts",
         "README.md",
         "minimap.ts",
-        "_locales/de/arcade-minimap-strings.json"
+        "_locales/de/arcade-minimap-strings.json",
+        "_locales/es/arcade-minimap-strings.json"
     ],
     "supportedTargets": [
         "arcade"

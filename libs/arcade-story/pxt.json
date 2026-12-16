@@ -36,7 +36,8 @@
         "cancel-all-cutscenes.md",
         "get-last-answer.md",
         "is-menu-open.md",
-        "_locales/de/arcade-story-strings.json"
+        "_locales/de/arcade-story-strings.json",
+        "_locales/es/arcade-story-strings.json"
     ],
     "supportedTargets": [
         "arcade"

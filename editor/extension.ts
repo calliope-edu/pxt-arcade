@@ -634,37 +634,43 @@ namespace pxt.editor {
     // Calliope edition: the "Create a sprite..." assistant (libs/device/pxtsnippets.json);
     // pxt shows its texts with rlf, the cloud translations do not have them
     const SPRITE_SNIPPET: pxt.Map<pxt.Map<string>> = {
-        "Create a Sprite": { "de": "Sprite erstellen", "fr": "Créer un sprite" },
-        "Create a sprite...": { "de": "Sprite erstellen …", "fr": "Créer un sprite…" },
-        "Draw your sprite": { "de": "Zeichne deinen Sprite", "fr": "Dessine ton sprite" },
+        "Create a Sprite": { "de": "Sprite erstellen", "fr": "Créer un sprite", "es": "Crear un sprite" },
+        "Create a sprite...": { "de": "Sprite erstellen …", "fr": "Créer un sprite…", "es": "Crear un sprite…" },
+        "Draw your sprite": { "de": "Zeichne deinen Sprite", "fr": "Dessine ton sprite", "es": "Dibuja tu sprite" },
         "Sprites are 2D characters and objects used in all MakeCode Arcade games. Click and drag to draw your own sprite.": {
             "de": "Sprites sind 2D-Figuren und -Objekte, die in allen Arcade-Spielen vorkommen. Klicke und ziehe, um deinen eigenen Sprite zu zeichnen.",
-            "fr": "Les sprites sont des personnages et des objets en 2D utilisés dans tous les jeux Arcade. Clique et fais glisser pour dessiner ton propre sprite."
+            "fr": "Les sprites sont des personnages et des objets en 2D utilisés dans tous les jeux Arcade. Clique et fais glisser pour dessiner ton propre sprite.",
+            "es": "Los sprites son personajes y objetos en 2D que aparecen en todos los juegos de Arcade. Haz clic y arrastra para dibujar tu propio sprite."
         },
-        "Name your sprite": { "de": "Gib deinem Sprite einen Namen", "fr": "Donne un nom à ton sprite" },
+        "Name your sprite": { "de": "Gib deinem Sprite einen Namen", "fr": "Donne un nom à ton sprite", "es": "Ponle un nombre a tu sprite" },
         "Naming sprites is important because you can use the name to refer to your sprite elsewhere in your program.": {
             "de": "Der Name ist wichtig, denn mit ihm kannst du an anderen Stellen im Programm auf deinen Sprite zugreifen.",
-            "fr": "Le nom est important, car il te permet de désigner ton sprite ailleurs dans ton programme."
+            "fr": "Le nom est important, car il te permet de désigner ton sprite ailleurs dans ton programme.",
+            "es": "El nombre es importante, porque con él puedes referirte a tu sprite en otras partes del programa."
         },
-        "What kind of sprite is this?": { "de": "Welcher Typ ist dein Sprite?", "fr": "De quel type est ton sprite ?" },
+        "What kind of sprite is this?": { "de": "Welcher Typ ist dein Sprite?", "fr": "De quel type est ton sprite ?", "es": "¿De qué tipo es tu sprite?" },
         "The kind of sprite is used when two sprites overlap.\n\nIf none of the kinds match your sprite, just select \"Player\".": {
             "de": "Der Typ wird gebraucht, wenn sich zwei Sprites überlappen.\n\nWenn keiner der Typen passt, wähle einfach „Player“.",
-            "fr": "Le type sert lorsque deux sprites se chevauchent.\n\nSi aucun type ne correspond à ton sprite, choisis simplement « Player »."
+            "fr": "Le type sert lorsque deux sprites se chevauchent.\n\nSi aucun type ne correspond à ton sprite, choisis simplement « Player ».",
+            "es": "El tipo se usa cuando dos sprites se superponen.\n\nSi ningún tipo encaja con tu sprite, elige simplemente «Player»."
         },
-        "Where should your sprite appear?": { "de": "Wo soll dein Sprite erscheinen?", "fr": "Où ton sprite doit-il apparaître ?" },
-        "X (horizontal):": { "de": "X (waagerecht):", "fr": "X (horizontal) :" },
-        "Y (vertical):": { "de": "Y (senkrecht):", "fr": "Y (vertical) :" },
+        "Where should your sprite appear?": { "de": "Wo soll dein Sprite erscheinen?", "fr": "Où ton sprite doit-il apparaître ?", "es": "¿Dónde debe aparecer tu sprite?" },
+        "X (horizontal):": { "de": "X (waagerecht):", "fr": "X (horizontal) :", "es": "X (horizontal):" },
+        "Y (vertical):": { "de": "Y (senkrecht):", "fr": "Y (vertical) :", "es": "Y (vertical):" },
         "This location is where your sprite will be when the game begins. 0 for X means the left of the screen, 0 for Y means the top of the screen.": {
             "de": "An dieser Stelle steht dein Sprite, wenn das Spiel beginnt. 0 bei X ist der linke Rand des Bildschirms, 0 bei Y der obere Rand.",
-            "fr": "C'est l'endroit où se trouvera ton sprite au début du jeu. 0 pour X correspond au bord gauche de l'écran, 0 pour Y au bord supérieur."
+            "fr": "C'est l'endroit où se trouvera ton sprite au début du jeu. 0 pour X correspond au bord gauche de l'écran, 0 pour Y au bord supérieur.",
+            "es": "Aquí estará tu sprite cuando empiece el juego. 0 en X es el borde izquierdo de la pantalla, 0 en Y el borde superior."
         },
         "Do you want to control your player with direction buttons?": {
             "de": "Möchtest du deinen Spieler mit den Richtungstasten steuern?",
-            "fr": "Veux-tu contrôler ton joueur avec les boutons de direction ?"
+            "fr": "Veux-tu contrôler ton joueur avec les boutons de direction ?",
+            "es": "¿Quieres controlar a tu jugador con los botones de dirección?"
         },
         "If you choose \"Yes\", the direction buttons or \"D-Pad\" will move your player left, right, up and down respectively.": {
             "de": "Wenn du „Ja“ wählst, bewegen die Richtungstasten (das Steuerkreuz) deinen Spieler nach links, rechts, oben und unten.",
-            "fr": "Si tu choisis « Oui », les boutons de direction (la croix directionnelle) déplacent ton joueur vers la gauche, la droite, le haut et le bas."
+            "fr": "Si tu choisis « Oui », les boutons de direction (la croix directionnelle) déplacent ton joueur vers la gauche, la droite, le haut et le bas.",
+            "es": "Si eliges «Sí», los botones de dirección (la cruceta) mueven a tu jugador a la izquierda, a la derecha, arriba y abajo."
         }
     };
     // Calliope edition: corrections of the cloud's block texts; German says "vom Typ" for the
@@ -684,7 +690,8 @@ namespace pxt.editor {
         },
         "pxt-status-bar": {
             "de": { "statusbars|block": "Statusleisten" },
-            "fr": { "statusbars|block": "Barres d'état" }
+            "fr": { "statusbars|block": "Barres d'état" },
+            "es": { "statusbars|block": "Barras de estado" }
         }
     };
 
@@ -740,6 +747,30 @@ namespace pxt.editor {
             "{id:group}Transformations": "Transformations",
             "{id:group}Compare": "Comparer",
             "{id:group}Locations": "Emplacements"
+        },
+        "es": {
+            "image.create|block": "crear imagen ancho %width alto %height",
+            "image.screenImage|block": "pantalla",
+            "image.Dimension.Width|block": "ancho",
+            "image.Dimension.Height|block": "alto",
+            "image.getDimension|block": "$picture $dimension",
+            "Image.clone|block": "clonar %picture=variables_get",
+            "Image.drawLine|block": "dibujar línea en %picture=variables_get de x %x0 y %y0 a x %x1 y %y1 %c=colorindexpicker",
+            "Image.drawRect|block": "dibujar rectángulo en %picture=variables_get en x %x y %y ancho %w alto %h %c=colorindexpicker",
+            "Image.fillRect|block": "rellenar rectángulo en %picture=variables_get en x %x y %y ancho %w alto %h %c=colorindexpicker",
+            "Image.fill|block": "rellenar %picture=variables_get con %c=colorindexpicker",
+            "Image.flipX|block": "voltear %picture=variables_get horizontalmente",
+            "Image.flipY|block": "voltear %picture=variables_get verticalmente",
+            "Image.getPixel|block": "color de %picture=variables_get en x %x y %y",
+            "Image.setPixel|block": "fijar color de %picture=variables_get en x %x y %y a %c=colorindexpicker",
+            "Image.replace|block": "cambiar color en %picture=variables_get de %from=colorindexpicker a %to=colorindexpicker",
+            "Image.drawTransparentImage|block": "$this dibujar $from en x $x y $y",
+            "Image.equals|block": "$this es igual a la imagen $other",
+            "{id:group}Create": "Crear",
+            "{id:group}Drawing": "Dibujar",
+            "{id:group}Transformations": "Transformaciones",
+            "{id:group}Compare": "Comparar",
+            "{id:group}Locations": "Posiciones"
         }
     };
     BLOCK_STRING_FIXES["device"] = IMAGE_BLOCK_STRINGS;
@@ -753,6 +784,10 @@ namespace pxt.editor {
         "fr": {
             "mySprite": "monSprite", "mySprite2": "monSprite2", "myEnemy": "monEnnemi",
             "projectile": "projectile", "otherSprite": "autreSprite", "statusbar": "barreEtat", "picture": "image"
+        },
+        "es": {
+            "mySprite": "miSprite", "mySprite2": "miSprite2", "myEnemy": "miEnemigo",
+            "projectile": "proyectil", "otherSprite": "otroSprite", "statusbar": "barraEstado", "picture": "imagen"
         }
     };
     const DEFAULT_VARIABLE_RE = new RegExp("^(" + Object.keys(DEFAULT_VARIABLE_NAMES["de"]).join("|") + ")$");
@@ -829,11 +864,13 @@ namespace pxt.editor {
     const KIND_NAMES: pxt.Map<pxt.Map<pxt.Map<string>>> = {
         "SpriteKind": {
             "de": { "Player": "Spielfigur", "Projectile": "Projektil", "Enemy": "Gegenpart", "Food": "Nahrung" },
-            "fr": { "Player": "Joueur", "Projectile": "Projectile", "Enemy": "Ennemi", "Food": "Nourriture" }
+            "fr": { "Player": "Joueur", "Projectile": "Projectile", "Enemy": "Ennemi", "Food": "Nourriture" },
+            "es": { "Player": "Jugador", "Projectile": "Proyectil", "Enemy": "Enemigo", "Food": "Comida" }
         },
         "StatusBarKind": {
             "de": { "Health": "Gesundheit", "Energy": "Energie", "Magic": "Magie", "EnemyHealth": "Gesundheit Gegenpart" },
-            "fr": { "Health": "Santé", "Energy": "Énergie", "Magic": "Magie", "EnemyHealth": "Santé ennemi" }
+            "fr": { "Health": "Santé", "Energy": "Énergie", "Magic": "Magie", "EnemyHealth": "Santé ennemi" },
+            "es": { "Health": "Salud", "Energy": "Energía", "Magic": "Magia", "EnemyHealth": "Salud del enemigo" }
         }
     };
     function kindNames(field: any): pxt.Map<string> {
@@ -842,27 +879,32 @@ namespace pxt.editor {
     }
     const SPRITE_KIND_MENU: pxt.Map<pxt.Map<string>> = {
         "de": { "CREATE": "Neuen Typ hinzufügen …", "RENAME": "Typ umbenennen …", "DELETE": "Typ löschen …" },
-        "fr": { "CREATE": "Ajouter un nouveau type…", "RENAME": "Renommer le type…", "DELETE": "Supprimer le type…" }
+        "fr": { "CREATE": "Ajouter un nouveau type…", "RENAME": "Renommer le type…", "DELETE": "Supprimer le type…" },
+        "es": { "CREATE": "Añadir un tipo nuevo…", "RENAME": "Renombrar el tipo…", "DELETE": "Eliminar el tipo…" }
     };
 
     // dialogs of the kind dropdown; pxt puts the English word "kind" into {0}
     const SPRITE_KIND_DIALOGS: pxt.Map<pxt.Map<string>> = {
-        "New {0}:": { "de": "Neuer Typ:", "fr": "Nouveau type :" },
+        "New {0}:": { "de": "Neuer Typ:", "fr": "Nouveau type :", "es": "Tipo nuevo:" },
         "The built-in {0} '{1}' cannot be renamed. Try creating a new kind instead!": {
             "de": "Der vordefinierte Typ '{1}' kann nicht umbenannt werden. Erstelle stattdessen einen neuen Typ!",
-            "fr": "Le type prédéfini '{1}' ne peut pas être renommé. Crée plutôt un nouveau type !"
+            "fr": "Le type prédéfini '{1}' ne peut pas être renommé. Crée plutôt un nouveau type !",
+            "es": "El tipo predefinido '{1}' no se puede renombrar. ¡Crea un tipo nuevo!"
         },
         "The built-in {0} '{1}' cannot be deleted.": {
             "de": "Der vordefinierte Typ '{1}' kann nicht gelöscht werden.",
-            "fr": "Le type prédéfini '{1}' ne peut pas être supprimé."
+            "fr": "Le type prédéfini '{1}' ne peut pas être supprimé.",
+            "es": "El tipo predefinido '{1}' no se puede eliminar."
         },
         "Delete {0} uses of the \"{1}\" {2}?": {
             "de": "{0} Verwendungen des Typs \"{1}\" löschen?",
-            "fr": "Supprimer {0} utilisations du type \"{1}\" ?"
+            "fr": "Supprimer {0} utilisations du type \"{1}\" ?",
+            "es": "¿Eliminar {0} usos del tipo \"{1}\"?"
         },
         "A {0} named '{1}' already exists.": {
             "de": "Es gibt schon einen Typ namens '{1}'.",
-            "fr": "Un type nommé '{1}' existe déjà."
+            "fr": "Un type nommé '{1}' existe déjà.",
+            "es": "Ya existe un tipo llamado '{1}'."
         }
     };
 
@@ -1253,6 +1295,18 @@ namespace pxt.editor {
             files[pxt.CONFIG_NAME] = JSON.stringify(config, null, 4);
         }
     }
+    // the jacdac-multiplayer package shows messages on the device (join? connected, ...);
+    // the device does not know the editor's language, so it is put into the package's code
+    // (MESSAGE_LANG in libs/jacdac-multiplayer/multiplayer.ts) before projects are compiled
+    function localizeMultiplayerMessages(t: pxt.TargetBundle) {
+        const files = t && t.bundledpkgs && t.bundledpkgs["jacdac-multiplayer"];
+        const name = "multiplayer.ts";
+        if (!files || !files[name]) return;
+        const lang = pxt.Util.userLanguage() || "en";
+        const base = lang.split("-")[0];
+        const code = /^es-MX$/i.test(lang) ? "es-MX" : ["de", "fr", "es"].indexOf(base) >= 0 ? base : "en";
+        files[name] = files[name].replace(/const MESSAGE_LANG: string = "[\w-]+"/, `const MESSAGE_LANG: string = "${code}"`);
+    }
     // pxt's message for compiler error 9283; it comes from the compile worker, where
     // pxt.Util._localize is not ours, so the shown text is replaced (see MutationObserver)
     const PROGRAM_TOO_BIG_RX = /program too big by (\d+) bytes!/;
@@ -1400,10 +1454,20 @@ namespace pxt.editor {
         const liveTranslationsAsync = pxt.Util.downloadLiveTranslationsAsync;
         (pxt.Util as any).downloadLiveTranslationsAsync = (lang: string, filename: string, ...rest: any[]) =>
             (liveTranslationsAsync as any)(lang, filename, ...rest).then((strings: pxt.Map<string>) => {
+                // texts of the editor itself that the cloud does not have (editor/blockstrings.ts)
+                const ui = filename == "strings.json" && pxt.editor.blockstrings.UI[lang.split("-")[0]];
+                if (ui) return Object.assign({}, ui, strings || {});
                 const m = /^[^/]+\/(.+)-strings\.json$/.exec(filename || "");
                 const pkg = m && pxt.appTarget.bundledpkgs && pxt.appTarget.bundledpkgs[m[1].replace(/-jsdoc$/, "")];
                 const own = pkg && (pkg[`_locales/${lang}/${m[1]}-strings.json`] || pkg[`_locales/${lang.split("-")[0]}/${m[1]}-strings.json`]);
-                const fixes = m && BLOCK_STRING_FIXES[m[1]] && BLOCK_STRING_FIXES[m[1]][lang.split("-")[0]];
+                const base = lang.split("-")[0];
+                // hardware variants ("mixer---nrf52") use the texts of their package ("mixer")
+                const pkgName = m && m[1].replace(/---.*$/, "");
+                const extra = m && pxt.editor.blockstrings.TEXTS[base] && pxt.editor.blockstrings.TEXTS[base][pkgName];
+                const own_fixes = m && BLOCK_STRING_FIXES[pkgName] && BLOCK_STRING_FIXES[pkgName][base];
+                // regional texts (es-MX) over the language's
+                const region = m && pxt.editor.blockstrings.TEXTS_REGION[lang] && pxt.editor.blockstrings.TEXTS_REGION[lang][pkgName];
+                const fixes = extra || own_fixes || region ? Object.assign({}, extra, own_fixes, region) : undefined;
                 if (!own && !fixes) return strings;
                 let result = strings || {};
                 try {
@@ -1539,6 +1603,7 @@ namespace pxt.editor {
         let appTarget = pxt.appTarget;
         patchShareUrls(appTarget);
         localizeExtensionCards(appTarget);
+        localizeMultiplayerMessages(appTarget);
         Object.defineProperty(pxt, "appTarget", {
             configurable: true,
             enumerable: true,
@@ -1547,6 +1612,7 @@ namespace pxt.editor {
                 appTarget = t;
                 patchShareUrls(t);
                 localizeExtensionCards(t);
+                localizeMultiplayerMessages(t);
             }
         });
         // ... and open such links: "#pub:/<id>" -> "#pub:<id>"

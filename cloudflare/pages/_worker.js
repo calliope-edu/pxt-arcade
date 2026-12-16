@@ -72,9 +72,9 @@ export default {
         // translations are in l10n/<language>/<path>.md (from l10n/ of the repository)
         const lang = url.searchParams.get("lang");
         if (lang && /^\/docs\/.+\.md$/.test(url.pathname) && !/(^|\/)\.\.(\/|$)/.test(url.pathname)) {
-            const base = lang.toLowerCase().split("-")[0];
-            if (/^[a-z]{2,3}$/.test(base)) {
-                const r = await env.ASSETS.fetch(new Request(url.origin + "/l10n/" + base + url.pathname.slice(5), { headers: request.headers }));
+            // a region's own version first (l10n/es-mx: only what differs from l10n/es)
+            for (const dir of langDirs(lang)) {
+                const r = await env.ASSETS.fetch(new Request(url.origin + "/l10n/" + dir + url.pathname.slice(5), { headers: request.headers }));
                 if (r.ok || r.status === 304) return r;
             }
         }
@@ -84,8 +84,8 @@ export default {
         if (info && (request.method === "GET" || request.method === "HEAD")) {
             const cookie = /(?:^|;\s*)PXT_LANG=([\w-]+)/.exec(request.headers.get("cookie") || "");
             const accept = (request.headers.get("accept-language") || "").split(",")[0];
-            const want = (url.searchParams.get("lang") || (cookie && cookie[1]) || accept || "en").toLowerCase().split("-")[0];
-            const targets = (want === "en" ? [] : [`/l10n/${want}/skillmap/educator-info/${info[1]}`])
+            const want = url.searchParams.get("lang") || (cookie && cookie[1]) || accept || "en";
+            const targets = langDirs(want).filter(d => d !== "en").map(d => `/l10n/${d}/skillmap/educator-info/${info[1]}`)
                 .concat([`/docs/skillmap/educator-info/${info[1]}`]);
             for (const t of targets) {
                 const r = await env.ASSETS.fetch(new Request(url.origin + t, { headers: request.headers }));
@@ -97,3 +97,11 @@ export default {
         return staticFallback(request, env, url);
     }
 };
+
+// folders of l10n/ for a language code: "es-MX" → ["es-mx", "es"], "de" → ["de"]
+function langDirs(lang) {
+    const l = String(lang || "").toLowerCase();
+    const base = l.split("-")[0];
+    if (!/^[a-z]{2,3}$/.test(base)) return [];
+    return /^[a-z]{2,3}-[a-z]{2,4}$/.test(l) ? [l, base] : [base];
+}

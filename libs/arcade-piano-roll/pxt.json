@@ -7,7 +7,8 @@
         "api.ts",
         "main.ts",
         "docs/create-song.md",
-        "_locales/de/arcade-piano-roll-strings.json"
+        "_locales/de/arcade-piano-roll-strings.json",
+        "_locales/es/arcade-piano-roll-strings.json"
     ],
     "supportedTargets": [
         "arcade"

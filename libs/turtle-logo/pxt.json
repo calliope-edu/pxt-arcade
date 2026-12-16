@@ -12,7 +12,8 @@
         "tutorial-info-cache.json",
         "images.g.jres",
         "images.g.ts",
-        "_locales/de/turtle-logo-strings.json"
+        "_locales/de/turtle-logo-strings.json",
+        "_locales/es/turtle-logo-strings.json"
     ],
     "supportedTargets": [
         "arcade"

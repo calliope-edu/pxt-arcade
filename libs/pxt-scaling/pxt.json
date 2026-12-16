@@ -15,7 +15,8 @@
         "docs/create-rotations.md",
         "docs/scale-3x.md",
         "docs/scale-half.md",
-        "_locales/de/pxt-scaling-strings.json"
+        "_locales/de/pxt-scaling-strings.json",
+        "_locales/es/pxt-scaling-strings.json"
     ],
     "public": true,
     "supportedTargets": [

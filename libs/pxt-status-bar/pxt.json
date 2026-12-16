@@ -25,7 +25,8 @@
         "docs/on-status-reached.md",
         "docs/on-display-updated.md",
         "docs/all-of-kind.md",
-        "_locales/de/pxt-status-bar-strings.json"
+        "_locales/de/pxt-status-bar-strings.json",
+        "_locales/es/pxt-status-bar-strings.json"
     ],
     "public": true,
     "supportedTargets": [

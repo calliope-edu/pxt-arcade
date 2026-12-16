@@ -1,0 +1,13 @@
+{
+  "TextSprite.setBorder|block": "fijar borde de $this(textSprite) $width $color || y margen $padding",
+  "TextSprite.setIcon|block": "fijar icono de $this(textSprite) a $icon=screen_image_picker",
+  "TextSprite.setMaxFontHeight|block": "fijar altura máxima de letra de $this(textSprite) a $height",
+  "TextSprite.setOutline|block": "fijar contorno de $this(textSprite) $width $color",
+  "TextSprite.setText|block": "fijar texto de $this(textSprite) a $text",
+  "textsprite.create|block": "sprite de texto $text || con $fg sobre $bg",
+  "{id:category}SpriteKind": "TipoDeSprite",
+  "{id:category}TextSprite": "SpriteDeTexto",
+  "{id:category}Textsprite": "Sprite de texto",
+  "{id:group}Create": "Crear",
+  "{id:group}Modify": "Modificar"
+}

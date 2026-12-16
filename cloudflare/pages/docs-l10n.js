@@ -4,35 +4,35 @@
 (function () {
     var TEXTS = {
         // card descriptions (lf)
-        "True or false values": { de: "Werte wahr oder falsch", fr: "Valeurs vrai ou faux" },
-        "Logic operators and constants": { de: "Logische Operatoren und Konstanten", fr: "Opérateurs et constantes logiques" },
-        "Conditional statement": { de: "Bedingte Anweisung", fr: "Instruction conditionnelle" },
-        "Loops and repetition": { de: "Schleifen und Wiederholungen", fr: "Boucles et répétitions" },
-        "Repeat code while a condition is true.": { de: "Wiederholt Code, solange eine Bedingung wahr ist.", fr: "Répète du code tant qu'une condition est vraie." },
-        "Repeat code for each item in a list.": { de: "Wiederholt Code für jedes Element einer Liste.", fr: "Répète du code pour chaque élément d'une liste." },
-        "Break out of the current loop.": { de: "Verlässt die aktuelle Schleife.", fr: "Sort de la boucle en cours." },
-        "Skip iteration and continue the current loop.": { de: "Überspringt den Durchlauf und setzt die Schleife fort.", fr: "Saute l'itération et continue la boucle en cours." },
-        "Repeat code for a given number of times using an index.": { de: "Wiederholt Code eine bestimmte Anzahl von Malen mit einem Index.", fr: "Répète du code un nombre de fois donné à l'aide d'un index." },
-        "Repeat code for a given number of times.": { de: "Wiederholt Code eine bestimmte Anzahl von Malen.", fr: "Répète du code un nombre de fois donné." },
-        "Variables": { de: "Variablen", fr: "Variables" },
-        "Assign a value to a named variable.": { de: "Weist einer benannten Variablen einen Wert zu.", fr: "Attribue une valeur à une variable nommée." }
+        "True or false values": { de: "Werte wahr oder falsch", fr: "Valeurs vrai ou faux", es: "Valores verdadero o falso" },
+        "Logic operators and constants": { de: "Logische Operatoren und Konstanten", fr: "Opérateurs et constantes logiques", es: "Operadores y constantes lógicos" },
+        "Conditional statement": { de: "Bedingte Anweisung", fr: "Instruction conditionnelle", es: "Instrucción condicional" },
+        "Loops and repetition": { de: "Schleifen und Wiederholungen", fr: "Boucles et répétitions", es: "Bucles y repeticiones" },
+        "Repeat code while a condition is true.": { de: "Wiederholt Code, solange eine Bedingung wahr ist.", fr: "Répète du code tant qu'une condition est vraie.", es: "Repite código mientras una condición sea verdadera." },
+        "Repeat code for each item in a list.": { de: "Wiederholt Code für jedes Element einer Liste.", fr: "Répète du code pour chaque élément d'une liste.", es: "Repite código para cada elemento de una lista." },
+        "Break out of the current loop.": { de: "Verlässt die aktuelle Schleife.", fr: "Sort de la boucle en cours.", es: "Sale del bucle actual." },
+        "Skip iteration and continue the current loop.": { de: "Überspringt den Durchlauf und setzt die Schleife fort.", fr: "Saute l'itération et continue la boucle en cours.", es: "Salta la iteración y continúa el bucle actual." },
+        "Repeat code for a given number of times using an index.": { de: "Wiederholt Code eine bestimmte Anzahl von Malen mit einem Index.", fr: "Répète du code un nombre de fois donné à l'aide d'un index.", es: "Repite código un número de veces usando un índice." },
+        "Repeat code for a given number of times.": { de: "Wiederholt Code eine bestimmte Anzahl von Malen.", fr: "Répète du code un nombre de fois donné.", es: "Repite código un número de veces." },
+        "Variables": { de: "Variablen", fr: "Variables", es: "Variables" },
+        "Assign a value to a named variable.": { de: "Weist einer benannten Variablen einen Wert zu.", fr: "Attribue une valeur à une variable nommée.", es: "Asigna un valor a una variable con nombre." }
     };
     var TITLES = {
-        "Boolean": { de: "Wahrheitswert", fr: "Booléen" },
-        "Logic": { de: "Logik", fr: "Logique" },
-        "if": { de: "wenn", fr: "si" },
-        "Loops": { de: "Schleifen", fr: "Boucles" },
-        "while": { de: "während", fr: "tant que" },
-        "for of": { de: "für Element", fr: "pour chaque élément" },
-        "break": { de: "abbrechen", fr: "interrompre" },
-        "continue": { de: "fortfahren", fr: "continuer" },
-        "for": { de: "für", fr: "pour" },
-        "repeat": { de: "wiederholen", fr: "répéter" },
-        "Variables": { de: "Variablen", fr: "Variables" },
-        "variable declaration": { de: "Variablendeklaration", fr: "Déclaration de variable" },
-        "Math": { de: "Mathematik", fr: "Maths" },
-        "text": { de: "Text", fr: "Texte" },
-        "Arrays": { de: "Arrays", fr: "Tableaux" }
+        "Boolean": { de: "Wahrheitswert", fr: "Booléen", es: "Booleano" },
+        "Logic": { de: "Logik", fr: "Logique", es: "Lógica" },
+        "if": { de: "wenn", fr: "si", es: "si" },
+        "Loops": { de: "Schleifen", fr: "Boucles", es: "Bucles" },
+        "while": { de: "während", fr: "tant que", es: "mientras" },
+        "for of": { de: "für Element", fr: "pour chaque élément", es: "para cada elemento" },
+        "break": { de: "abbrechen", fr: "interrompre", es: "interrumpir" },
+        "continue": { de: "fortfahren", fr: "continuer", es: "continuar" },
+        "for": { de: "für", fr: "pour", es: "para" },
+        "repeat": { de: "wiederholen", fr: "répéter", es: "repetir" },
+        "Variables": { de: "Variablen", fr: "Variables", es: "Variables" },
+        "variable declaration": { de: "Variablendeklaration", fr: "Déclaration de variable", es: "Declaración de variable" },
+        "Math": { de: "Mathematik", fr: "Maths", es: "Matemática" },
+        "text": { de: "Text", fr: "Texte", es: "Texto" },
+        "Arrays": { de: "Arrays", fr: "Tableaux", es: "Arreglos" }
     };
 
     function lang() {
@@ -78,6 +78,10 @@
         fr: {
             mySprite: "monSprite", mySprite2: "monSprite2", myEnemy: "monEnnemi",
             projectile: "projectile", otherSprite: "autreSprite", statusbar: "barreEtat", picture: "image"
+        },
+        es: {
+            mySprite: "miSprite", mySprite2: "miSprite2", myEnemy: "miEnemigo",
+            projectile: "proyectil", otherSprite: "otroSprite", statusbar: "barraEstado", picture: "imagen"
         }
     };
     var NAME_RE = new RegExp("^(" + Object.keys(VARIABLE_NAMES.de).join("|") + ")$");
@@ -112,7 +116,7 @@
                     });
                 }).catch(function () { });
             }
-            var li = { de: 0, fr: 1 }[lang()];
+            var li = { de: 0, fr: 1, es: 2 }[lang()];
             var docs = li === undefined ? Promise.resolve(null)
                 : fetch("/docs-jsdoc.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
             return before.then(function () { return localizeApisAsync.apply(pxtc, args); }).then(function (result) {
@@ -152,7 +156,7 @@
     }
 
     // ---- static help pages (/docs/<path>, also loaded there by prepare.sh) ----
-    // they are rendered in English; for German and French the article is rendered again from
+    // they are rendered in English; for German, French and Spanish the article is rendered again from
     // l10n/<lang>/<path>.md before pxt draws the blocks of the page
     var isStaticPage = !/(^|\/)docs(\.html)?$/.test(location.pathname.replace(/\/$/, ""))
         || !/#(doc|md):/.test(location.hash);
@@ -160,6 +164,11 @@
         var m = /(?:^|;\s*)PXT_LANG=([\w-]+)/.exec(document.cookie || "");
         var l = (m && m[1]) || (navigator.language || "en");
         return l.toLowerCase().split("-")[0];
+    }
+    function pageRegion() {
+        var m = /(?:^|;\s*)PXT_LANG=([\w-]+)/.exec(document.cookie || "");
+        var l = ((m && m[1]) || navigator.language || "").toLowerCase();
+        return /^[a-z]{2,3}-[a-z]{2,4}$/.test(l) ? l : "";
     }
     function pagePath() {
         var p = decodeURIComponent(location.pathname).replace(/\.html$/, "").replace(/\/+$/, "");
@@ -172,9 +181,13 @@
         var l = pageLang(), path = pagePath();
         var article = document.querySelector(".ui.text");
         // English pages too, where the edition has its own version (l10n/en, e.g. faq)
-        if (!/^(en|de|fr)$/.test(l) || !path || !article || !window.pxt || !pxt.docs) return (translatedPage = Promise.resolve());
-        translatedPage = fetch("/l10n/" + l + "/" + path + ".md").then(function (r) {
-            return r.ok ? r.text() : null;
+        if (!/^(en|de|fr|es)$/.test(l) || !path || !article || !window.pxt || !pxt.docs) return (translatedPage = Promise.resolve());
+        // a region's own version first (l10n/es-mx: only what differs from l10n/es)
+        var region = pageRegion();
+        var first = region ? fetch("/l10n/" + region + "/" + path + ".md").then(function (r) { return r.ok ? r.text() : null; }).catch(function () { return null; })
+            : Promise.resolve(null);
+        translatedPage = first.then(function (md) {
+            return md || fetch("/l10n/" + l + "/" + path + ".md").then(function (r) { return r.ok ? r.text() : null; });
         }).then(function (md) {
             if (!md) return;
             var html = pxt.docs.renderMarkdown({ template: "@body@", markdown: md, theme: pxt.appTarget.appTheme });
@@ -214,15 +227,15 @@
     }
     // labels of the remaining menu entries
     var MENU_LABELS = {
-        "Reference": { de: "Referenz", fr: "Référence" },
-        "Blocks": { de: "Blöcke", fr: "Blocs" },
-        "Loops": { de: "Schleifen", fr: "Boucles" },
-        "Logic": { de: "Logik", fr: "Logique" },
-        "Variables": { de: "Variablen", fr: "Variables" },
-        "Types": { de: "Typen", fr: "Types" },
-        "Blocks Gallery": { de: "Block-Galerie", fr: "Galerie de blocs" },
-        "FAQ": { de: "Häufige Fragen", fr: "FAQ" },
-        "Search...": { de: "Suchen …", fr: "Rechercher…" }
+        "Reference": { de: "Referenz", fr: "Référence", es: "Referencia" },
+        "Blocks": { de: "Blöcke", fr: "Blocs", es: "Bloques" },
+        "Loops": { de: "Schleifen", fr: "Boucles", es: "Bucles" },
+        "Logic": { de: "Logik", fr: "Logique", es: "Lógica" },
+        "Variables": { de: "Variablen", fr: "Variables", es: "Variables" },
+        "Types": { de: "Typen", fr: "Types", es: "Tipos" },
+        "Blocks Gallery": { de: "Block-Galerie", fr: "Galerie de blocs", es: "Galería de bloques" },
+        "FAQ": { de: "Häufige Fragen", fr: "FAQ", es: "Preguntas frecuentes" },
+        "Search...": { de: "Suchen …", fr: "Rechercher…", es: "Buscar…" }
     };
     function translateMenu() {
         var l = pageLang();

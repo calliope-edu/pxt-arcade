@@ -1,0 +1,22 @@
+{
+  "MakeyMakey.MakeyMakeyKey.A|block": "A",
+  "MakeyMakey.MakeyMakeyKey.DOWN|block": "FLECHA ABAJO",
+  "MakeyMakey.MakeyMakeyKey.D|block": "D",
+  "MakeyMakey.MakeyMakeyKey.F|block": "F",
+  "MakeyMakey.MakeyMakeyKey.G|block": "G",
+  "MakeyMakey.MakeyMakeyKey.LEFT_CLICK|block": "CLIC IZQUIERDO",
+  "MakeyMakey.MakeyMakeyKey.LEFT|block": "FLECHA IZQUIERDA",
+  "MakeyMakey.MakeyMakeyKey.RIGHT_CLICK|block": "CLIC DERECHO",
+  "MakeyMakey.MakeyMakeyKey.RIGHT|block": "FLECHA DERECHA",
+  "MakeyMakey.MakeyMakeyKey.SPACE|block": "ESPACIO",
+  "MakeyMakey.MakeyMakeyKey.S|block": "S",
+  "MakeyMakey.MakeyMakeyKey.UP|block": "FLECHA ARRIBA",
+  "MakeyMakey.MakeyMakeyKey.W|block": "W",
+  "MakeyMakey.PlayerNumber.FOUR|block": "jugador 4",
+  "MakeyMakey.PlayerNumber.ONE|block": "jugador 1",
+  "MakeyMakey.PlayerNumber.THREE|block": "jugador 3",
+  "MakeyMakey.PlayerNumber.TWO|block": "jugador 2",
+  "MakeyMakey.setMakeyMakeyDefaults|block": "usar teclas predeterminadas de Makey Makey",
+  "MakeyMakey.setSimulatorKeymap|block": "fijar teclas del simulador para $playerNumber \n ARRIBA $buttonUp \n ABAJO $buttonDown \n IZQUIERDA $buttonLeft \n DERECHA $buttonRight \n A $buttonA \n B $buttonB",
+  "{id:category}MakeyMakey": "MakeyMakey"
+}

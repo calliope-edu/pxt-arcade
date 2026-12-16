@@ -335,12 +335,50 @@ namespace jacdac.multiplayer {
         const until = control.millis() + 3500
         const hint = scene.createRenderable(1000, () => {
             if (control.millis() < until)
-                drawBox(["Anderes Spiel erkannt", "Gleiches Spiel auf", "beide Calliope mini!"])
+                drawBox(msg(0, 3))
         })
         control.runInParallel(() => {
             pause(3600)
             hint.destroy()
         })
+    }
+
+    // Meldungen auf dem Geraet je Sprache. Der Editor setzt beim Start die Sprache des
+    // Editors in MESSAGE_LANG ein (editor/extension.ts, localizeMultiplayerMessages);
+    // ohne Editor (z. B. Kommandozeile) bleibt es Deutsch.
+    const MESSAGE_LANG: string = "de"
+    // Reihenfolge: anderes Spiel (3), Mitspielen? (3), getrennt (3), verbinde (2), verbunden (2)
+    function messages(): string[] {
+        switch (MESSAGE_LANG) {
+            case "en": return ["Different game found", "Load the same game", "on both Calliope mini!",
+                "Calliope mini found!", "Join the game?", "A = Yes   B = No",
+                "Connection lost", "Check the cable", "B = own game",
+                "Connecting...", "Please wait",
+                "Connected", "You are player "]
+            case "fr": return ["Autre jeu détecté", "Charge le même jeu", "sur les 2 Calliope mini",
+                "Calliope mini trouvé !", "Jouer ensemble ?", "A = Oui   B = Non",
+                "Connexion perdue", "Vérifie le câble", "B = ton propre jeu",
+                "Connexion...", "Patiente un peu",
+                "Connecté", "Tu es le joueur "]
+            case "es": return ["Otro juego detectado", "Carga el mismo juego", "en ambos Calliope mini",
+                "¡Calliope mini visto!", "¿Jugar juntos?", "A = Sí   B = No",
+                "Conexión perdida", "Revisa el cable", "B = tu propio juego",
+                "Conectando...", "Espera, por favor",
+                "Conectado", "Eres el jugador "]
+            case "es-MX": return ["Otro juego detectado", "Carga el mismo juego", "en ambos Calliope mini",
+                "¡Calliope mini visto!", "¿Jugamos juntos?", "A = Sí   B = No",
+                "Se perdió la conexión", "Revisa el cable", "B = tu propio juego",
+                "Conectando...", "Espera, por favor",
+                "Conectado", "Eres el jugador "]
+            default: return ["Anderes Spiel erkannt", "Gleiches Spiel auf", "beide Calliope mini!",
+                "Calliope mini erkannt!", "Mitspielen?", "A = Ja   B = Nein",
+                "Verbindung getrennt", "Kabel pruefen", "B = eigenes Spiel",
+                "Verbinde...", "Bitte warten",
+                "Verbunden", "Du bist Spieler "]
+        }
+    }
+    function msg(from: number, count: number): string[] {
+        return messages().slice(from, from + count)
     }
 
     function drawBox(lines: string[]) {
@@ -358,7 +396,7 @@ namespace jacdac.multiplayer {
         controller.A.onEvent(ControllerButtonEvent.Pressed, () => (answer = 1))
         controller.B.onEvent(ControllerButtonEvent.Pressed, () => (answer = 2))
         game.onPaint(() => {
-            drawBox(["Calliope mini erkannt!", "Mitspielen?", "A = Ja   B = Nein"])
+            drawBox(msg(3, 3))
         })
         pauseUntil(() => answer != 0 || hasGuests() || !hostAlive(id))
         game.popScene()
@@ -416,7 +454,7 @@ namespace jacdac.multiplayer {
                 screen.drawImage(mirrorImage, 0, 0)
                 if (mirrorStats) drawMirrorStats()
                 if (!connected)
-                    drawBox(["Verbindung getrennt", "Kabel pruefen", "B = eigenes Spiel"])
+                    drawBox(msg(6, 3))
                 return
             }
             if (guestRenderer) {
@@ -424,14 +462,14 @@ namespace jacdac.multiplayer {
                 // Spielzustand des Hosts); nur Verbindungsprobleme werden ueberlagert
                 guestRenderer(screen)
                 if (!connected)
-                    drawBox(["Verbindung getrennt", "Kabel pruefen", "B = eigenes Spiel"])
+                    drawBox(msg(6, 3))
                 return
             }
             screen.fill(12)
             if (!connected)
-                drawBox(["Verbindung getrennt", "Kabel pruefen", "B = eigenes Spiel"])
-            else if (!myPlayer) drawBox(["Verbinde...", "Bitte warten"])
-            else drawBox(["Verbunden", "Du bist Spieler " + myPlayer])
+                drawBox(msg(6, 3))
+            else if (!myPlayer) drawBox(msg(9, 2))
+            else drawBox([messages()[11], messages()[12] + myPlayer])
             // Tastenanzeige: gedrueckte Tasten leuchten
             const mask = guestServer.state[0]
             for (let k = 0; k < NUM_BUTTONS; ++k)
@@ -460,7 +498,7 @@ namespace jacdac.multiplayer {
                 // zeigt der Host gerade eine andere Szene (sendPlayfield), kommen Bildstreifen
                 if (mirrorImage && mirrorReceived > frameReceived) target.drawImage(mirrorImage, 0, 0)
                 if (control.millis() - myHostSeen >= TIMEOUT)
-                    drawBox(["Verbindung getrennt", "Kabel pruefen", "B = eigenes Spiel"])
+                    drawBox(msg(6, 3))
             })
         })
     }

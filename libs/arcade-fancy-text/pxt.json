@@ -48,7 +48,8 @@
         "built-fonts/sports-two-tone-font.ts",
         "built-fonts/tiny-4-font.ts",
         "main.ts",
-        "_locales/de/arcade-fancy-text-strings.json"
+        "_locales/de/arcade-fancy-text-strings.json",
+        "_locales/es/arcade-fancy-text-strings.json"
     ],
     "supportedTargets": [
         "arcade"

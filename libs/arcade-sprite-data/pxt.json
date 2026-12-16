@@ -9,7 +9,8 @@
         "README.md",
         "SECURITY.md",
         "main.ts",
-        "_locales/de/arcade-sprite-data-strings.json"
+        "_locales/de/arcade-sprite-data-strings.json",
+        "_locales/es/arcade-sprite-data-strings.json"
     ],
     "supportedTargets": [
         "arcade"

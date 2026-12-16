@@ -28,7 +28,8 @@
         "docs/get_timer.md",
         "docs/show_timer.md",
         "docs/start_count_up_game.md",
-        "_locales/de/carnival-strings.json"
+        "_locales/de/carnival-strings.json",
+        "_locales/es/carnival-strings.json"
     ],
     "supportedTargets": [
         "arcade"

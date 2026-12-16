@@ -8,7 +8,8 @@
     "files": [
         "README.md",
         "combos.ts",
-        "_locales/de/pxt-button-combos-strings.json"
+        "_locales/de/pxt-button-combos-strings.json",
+        "_locales/es/pxt-button-combos-strings.json"
     ],
     "public": true,
     "supportedTargets": [

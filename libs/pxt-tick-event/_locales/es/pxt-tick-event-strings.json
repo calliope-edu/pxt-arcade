@@ -1,0 +1,5 @@
+{
+  "tickevent.createKV|block": "clave $key valor $value",
+  "tickevent.post|block": "enviar evento tick $tickData",
+  "{id:category}Tickevent": "Evento tick"
+}

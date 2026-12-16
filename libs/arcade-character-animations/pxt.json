@@ -20,7 +20,8 @@
         "docs/lock-facing-direction.md",
         "docs/facing-direction.md",
         "docs/unlock-facing-direction.md",
-        "_locales/de/arcade-character-animations-strings.json"
+        "_locales/de/arcade-character-animations-strings.json",
+        "_locales/es/arcade-character-animations-strings.json"
     ],
     "supportedTargets": [
         "arcade"

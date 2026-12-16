@@ -32,7 +32,8 @@
         "docs/register-on-sprite-direction-update-handler.md",
         "docs/get-sprite-attribute.md",
         "docs/set-sprite-attribute.md",
-        "_locales/de/pxt-raycasting-strings.json"
+        "_locales/de/pxt-raycasting-strings.json",
+        "_locales/es/pxt-raycasting-strings.json"
     ],
     "supportedTargets": [
         "arcade"

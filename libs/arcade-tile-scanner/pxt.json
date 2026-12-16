@@ -41,7 +41,8 @@
         "docs/update-tiles.md",
         "docs/set-outline-color.md",
         "docs/set-outline-thickness.md",
-        "_locales/de/arcade-tile-scanner-strings.json"
+        "_locales/de/arcade-tile-scanner-strings.json",
+        "_locales/es/arcade-tile-scanner-strings.json"
     ],
     "supportedTargets": [
         "arcade"

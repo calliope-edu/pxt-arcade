@@ -12,7 +12,8 @@
         "search.ts",
         "tiles.util.jres",
         "tiles.util.ts",
-        "_locales/de/tilemaps-strings.json"
+        "_locales/de/tilemaps-strings.json",
+        "_locales/es/tilemaps-strings.json"
     ],
     "supportedTargets": [
         "arcade"

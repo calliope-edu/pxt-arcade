@@ -24,6 +24,11 @@ cp "$HERE/_worker.js" "$DIST/_worker.js"
 # translations of the help pages (cards of code examples) after embed.js
 cp "$HERE/docs-l10n.js" "$DIST/docs-l10n.js"
 cp "$HERE/docs-jsdoc.json" "$DIST/docs-jsdoc.json"
+# the skillmap page loads its maps from our files (l10n/<lang>/skillmap), not from makecode.com
+cp "$HERE/skillmap-l10n.js" "$DIST/skillmap-l10n.js"
+rsync -a --delete "$HERE/skillmap-strings/" "$DIST/skillmap-strings/"
+grep -q skillmap-l10n.js "$DIST/skillmap.html" || perl -0pi -e 's#(<head[^>]*>)#$1\n<script src="/skillmap-l10n.js"></script>#' "$DIST/skillmap.html"
+grep -q skillmap-l10n.js "$DIST/skillmap.html" || { echo "skillmap-l10n.js not added to skillmap.html" >&2; exit 1; }
 # Security fix from pxt-core 13.3.x (microsoft/pxt#11775): codeembed.html only accepts messages
 # from its own origin. targetUrl is empty in the static build, so fall back to location.origin.
 grep -q 'ev.origin !==' "$DIST/codeembed.html" || perl -0pi -e 's/(window\.addEventListener\("message", function \(ev\) \{\n)/$1            if (ev.origin !== ((pxtConfig && pxtConfig.targetUrl) || location.origin)) return;\n/' "$DIST/codeembed.html"

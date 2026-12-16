@@ -9,7 +9,8 @@
     "files": [
         "README.md",
         "sprite-fx.ts",
-        "_locales/de/sprite-fx-strings.json"
+        "_locales/de/sprite-fx-strings.json",
+        "_locales/es/sprite-fx-strings.json"
     ],
     "public": true,
     "supportedTargets": [
