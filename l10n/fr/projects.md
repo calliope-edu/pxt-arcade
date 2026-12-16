@@ -51,7 +51,7 @@
         "imageUrl": "https://cdn.makecode.com/api/89699-84766-18852-49944/thumb"
     },
     {
-        "name": "Jeux de la communautés",
+        "name": "Jeux de la communauté",
         "url": "/community",
         "imageUrl": "/static/discourse/76895-38185-68305-99984.png",
         "largeImageUrl": "/static/community/blocky-boss-battle/blocky-boss-battle.gif",
@@ -82,6 +82,6 @@
 [Jeux de Blocs](/blocks-games),
 [Jeux JavaScript](/javascript-games),
 [Game Jam](/game-jam),
-[Jeux de la communautés](/community),
+[Jeux de la communauté](/community),
 [Game Jam Hall of Fame](/game-jam-hall-of-fame),
 [Graphiques et Maths](/graphics-math)

@@ -1451,12 +1451,42 @@ namespace pxt.editor {
         // (live translations), the package's own _locales/<lang> only when the cloud has
         // none; the edition's translations (e.g. libs/multiplayer/_locales/de) are added
         // over the cloud's, which are often incomplete
+        // the gallery names are loaded before this extension: correct them in place too
+        {
+            const lang = pxt.Util.userLanguage() || "";
+            const fix = pxt.editor.blockstrings.TARGET[lang] || pxt.editor.blockstrings.TARGET[lang.split("-")[0]];
+            const loaded = fix && pxt.Util.getLocalizedStrings();
+            if (loaded) {
+                // the home page may already show the old names: replace them there as well
+                const wrong: pxt.Map<string> = {};
+                Object.keys(fix).forEach(k => { if (loaded[k] && loaded[k] != fix[k]) wrong[loaded[k]] = fix[k]; });
+                Object.assign(loaded, fix);
+                const replaceShown = () => {
+                    const els = document.querySelectorAll("h2, .ui.header, .ui.card .header");
+                    for (let i = 0; i < els.length; i++) {
+                        const el = els[i] as HTMLElement;
+                        if (el.children.length) continue;
+                        const t = wrong[(el.textContent || "").trim()];
+                        if (t) el.textContent = t;
+                    }
+                };
+                if (Object.keys(wrong).length && document.body) {
+                    replaceShown();
+                    new MutationObserver(replaceShown).observe(document.body, { childList: true, subtree: true });
+                }
+            }
+        }
         const liveTranslationsAsync = pxt.Util.downloadLiveTranslationsAsync;
         (pxt.Util as any).downloadLiveTranslationsAsync = (lang: string, filename: string, ...rest: any[]) =>
             (liveTranslationsAsync as any)(lang, filename, ...rest).then((strings: pxt.Map<string>) => {
                 // texts of the editor itself that the cloud does not have (editor/blockstrings.ts)
                 const ui = filename == "strings.json" && pxt.editor.blockstrings.UI[lang.split("-")[0]];
                 if (ui) return Object.assign({}, ui, strings || {});
+                if (/(^|\/)target-strings\.json$/.test(filename || "")) {
+                    const target = pxt.editor.blockstrings.TARGET;
+                    const fix = target[lang] || target[lang.split("-")[0]];
+                    if (fix) return Object.assign({}, strings || {}, fix);
+                }
                 const m = /^[^/]+\/(.+)-strings\.json$/.exec(filename || "");
                 const pkg = m && pxt.appTarget.bundledpkgs && pxt.appTarget.bundledpkgs[m[1].replace(/-jsdoc$/, "")];
                 const own = pkg && (pkg[`_locales/${lang}/${m[1]}-strings.json`] || pkg[`_locales/${lang.split("-")[0]}/${m[1]}-strings.json`]);

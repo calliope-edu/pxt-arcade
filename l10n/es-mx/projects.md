@@ -46,7 +46,7 @@
         "videoUrl": "/static/javascript-games/planet-putt-putt.mp4"
     },
     {
-        "name": "Sala de juego",
+        "name": "Game Jam",
         "url": "/game-jam",
         "imageUrl": "https://cdn.makecode.com/api/89699-84766-18852-49944/thumb"
     },
@@ -81,7 +81,7 @@
 [Tutoriales multijugador](/multiplayer-tutorials),
 [Juegos en Bloques](/blocks-games),
 [Juegos en JavaScript](/javascript-games),
-[Sala de juego](/game-jam),
+[Game Jam](/game-jam),
 [Juegos de la Comunidad](/community),
 [Game Jam Hall of Fame](/game-jam-hall-of-fame),
 [Gráficos y Matemáticas](/graphics-math)

@@ -393,6 +393,13 @@ namespace pxt.editor.blockstrings {
         }
     };
 
+    // names of the home page galleries (arcade/target-strings.json) where Microsoft's
+    // translation is wrong; the same names are used in l10n/<lang>/projects.md
+    export const TARGET: pxt.Map<pxt.Map<string>> = {
+        "fr": { "Community Games": "Jeux de la communauté" },
+        "es-MX": { "Game Jam": "Game Jam" }
+    };
+
     // texts of the editor (pxt's strings.json) missing in the cloud; the cloud's own texts win
     export const UI: pxt.Map<pxt.Map<string>> = {
         "es": {
